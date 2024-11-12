@@ -1,16 +1,16 @@
-## Modelo Conceptual
-- [Home](Home)
-- [Enunciado del Proyecto](Enunciado-del-Proyecto)
-- [Modelo Conceptual](Modelo-Conceptual)
+# Proyecto de Software para Cajero Automático
 
-## Análisis
-- [Requerimientos](Requerimientos)
-- [Casos de Uso](Casos-de-Uso)
+| Integrantes                      | Correo                           | Rol           |
+|--------------------------        |----------------------------------|---------------|
+| [Diego Alejandro Herrera]        | dherrerab1@ucentral.edu.co       | Desarrollador |
+| [Erick Daniel Buritica  ]        | eburiticam@ucentral.edu.co       | Desarrollador |
 
-## Diseño
-- [Diagrama casos de uso](Diagrama-de-casos-de-uso)
-- [Diagrama de Clases (UML)](Diagrama-de-Clases-(UML))
-- [Diagrama de Componentes](Diagrama-de-Componentes)
 
-## Plan de pruebas
-- [Plan de pruebas](Plan-de-pruebas)
+
+
+Este proyecto tiene como objetivo crear un software para un cajero automático en el lenguaje java a la comodidad de los usuarios y un fácil funcionamiento de este mismo
+
+
+
+
+---
